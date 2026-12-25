@@ -3,8 +3,15 @@
 Planned plugin SDK for Friheim client UI extensions: stable traits/types for
 registering windows, drawing, receiving input/events and requesting data
 from the client host. Friheim is a free, no-pay-to-win Ragnarok Online
-Renewal server family (Pure 1–5x, Swift 6–20x, Storm 50–100x; first server:
-Midgard Pure).
+Renewal server family (Pure/Swift/Storm; first server: Midgard Pure).
+The 1–5x / 6–20x / 50–100x figures are internal design bands: each
+server's exact rate is set by Friheim and fixed for everyone — players
+choose a server, never an XP rate.
+
+**Language rule (Allan, 2026-12-25):** Friheim product and repos are
+English-first; translations are generated later from the English source.
+Conversation/memory with Allan stay pt-PT; do not write new product or
+repo text in Portuguese.
 
 **Status: architecture TODO, not implemented yet.** Until the design in
 `TODO.md` is decided, work here is design documentation only. Do not scaffold
@@ -31,7 +38,7 @@ Does not belong here:
 
 Component versions are pinned by the umbrella repo `admorelli/friheim` in
 `versions.lock.json`; SDK and protocol versions move together and are locked
-there. PACKETVER is 20220406.
+there. PACKETVER is 20250402.
 
 ## Security boundary (non-negotiable design rule)
 
