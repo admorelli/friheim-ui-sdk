@@ -1,0 +1,6 @@
+[package]
+name = "friheim-ui-sdk"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Intent types for Friheim client UI plugins. Plugins emit intents only; the server decides."
